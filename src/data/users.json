@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "username": "Leo",
+    "password": "12345",
+    "collection": [],
+    "token": ""
+  },
+  {
+    "id": 2,
+    "username": "John",
+    "password": "doe123",
+    "collection": [
+      {
+        "id": 150,
+        "nb": 5
+      },
+      {
+        "id": 4,
+        "nb": 4
+      },
+      {
+        "id": 7,
+        "nb": 4
+      },
+      {
+        "id": 1,
+        "nb": 4
+      },
+      {
+        "id": 25,
+        "nb": 1
+      }
+    ],
+    "currency": 10,
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkpvaG4iLCJpYXQiOjE3Njk2MDUwODB9.-7JJ-lytMJ5Ifd7Ur-aELBpuRuGURPUtSkvgf-YRMIk",
+    "lastBoosterOpened": "2026-01-28T14:16:57.305Z"
+  },
+  {
+    "id": 3,
+    "username": "John",
+    "password": "",
+    "collection": [],
+    "currency": 0
+  },
+  {
+    "id": 4,
+    "username": "Zack",
+    "password": "jack123",
+    "collection": []
+  },
+  {
+    "id": 5,
+    "username": "Bin",
+    "password": "palulu",
+    "collection": []
+  }
+]
