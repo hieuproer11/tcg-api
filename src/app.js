@@ -7,7 +7,7 @@ app.use(express.urlencoded({ extended: true }));
 
 app.use('/api/home', require('./routes/home'));
 app.use('/api/users', require('./routes/users'));
-
+app.use('/api/bid', require('./routes/encheres'));
 app.use('/api/cards', require('./routes/cards'));
 
 app.listen(port, () => {
